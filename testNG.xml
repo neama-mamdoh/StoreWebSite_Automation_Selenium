@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Tests Suite">
+    <parameter name="browser" value="chrome" />
+    <test name="Full Scenario">
+        <classes>
+            <class name="tests.RegisterTestWithErrors"/>
+            <class name="tests.RegisterTestWithNoErrors"/>
+            <class name="tests.InValidLoginTest"/>
+            <class name="tests.ValidLoginTest"/>
+            <class name="tests.SortTest"/>
+            <class name="tests.SearchTest"/>
+            <class name="tests.SearchInSubCategoryTest"/>
+            <class name="tests.OpenTabletPageTest"/>
+            <class name="tests.ChangeCurrencyTest"/>
+            <class name="tests.AddToCartTest"/>
+            <class name="tests.CheckoutTest"/>
+        </classes>
+    </test>
+</suite>
